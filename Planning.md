@@ -12,9 +12,9 @@
    - Remove rows that don't have UserId or factId
 
 ### Descriptive data stats:
-- [x] Number of participants
-- [x] Total Number of unique facts
-- [x] Amount of unique lessons
+- [x] Total number of participants
+- [x] Total number of unique facts
+- [x] Total number of unique lessons
 - [x] Amount of unique participants per lesson
 - [x] Amount of lessons for participants
 - [x] Amount of sessions per participants
