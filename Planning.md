@@ -5,19 +5,19 @@
 
 ## Basic functions (first priority)
 
-- [x] Read data (and set WD)
+- [x] Read data
 
 ### Preprocessing:
    - Anonymize data
    - Remove rows that don't have UserId or factId
 
 ### Descriptive data stats:
-- [ ] Number of participants
-- [ ] Total Number of unique facts
-- [ ] Amount of unique lessons
-- [ ] Amount of unique participants per lesson
-- [ ] Amount of lessons for participants
-- [ ] Amount of sessions per participants
+- [x] Number of participants
+- [x] Total Number of unique facts
+- [x] Amount of unique lessons
+- [x] Amount of unique participants per lesson
+- [x] Amount of lessons for participants
+- [x] Amount of sessions per participants
 
 ### Average session stats (data + plots):
    - Session duration
