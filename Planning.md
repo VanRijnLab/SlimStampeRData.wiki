@@ -32,7 +32,7 @@
    - Number of trials
    - Number of unique facts
    - Accuracy
-- [ ] Reaction time
+   - [ ] Reaction time
    - Repetition of facts
 
 
