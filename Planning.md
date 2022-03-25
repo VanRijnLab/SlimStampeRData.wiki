@@ -21,10 +21,10 @@
 
 ### Average session stats (data + plots):
    - Session duration
-   - Number of trials
-   - Number of unique facts
-   - Accuracy
-   - Reaction time
+   - [x] Number of sessions (per participant)
+   - [x] Number of unique facts (per participant)
+   - [x] Accuracy (per lesson)
+   - [x] Reaction time (per lesson)
    - Repetition of facts
 
 ### Individual overview stats (data + scatter/line plots) (option: to show individual):
@@ -32,19 +32,20 @@
    - Number of trials
    - Number of unique facts
    - Accuracy
-   - [ ] Reaction time
+   - [x] Reaction time
    - Repetition of facts
 
 
 ### RT/accuracy functions (data + plot)
    - Distribution RT/accuracy over all facts
-   - RT/accuracy over duration of session
-   - RT/accuracy over repetition of an item
+   - [x] RT over duration of session (for every participant)
+   - [x] RT/accuracy over repetition of an item (average)
 
 ### Rate of Forgetting (data + plot):
-  - General distribution ROF (average)
-  - Final alpha over all facts
-  - ROF over fact repetition for individual
+  - [x] Average ROF of all facts
+  - [x] Final alpha over all facts
+  - [x] Average ROF of all participants
+  - [x] ROF for individual
   - ROF of one fact over all individuals
 
 
@@ -55,7 +56,7 @@
 
  - Example project with folder structure
  - Cleaning data (many user options)
- - R package in Github format
+ - [x] R package in Github format
  - Extra functions
 
 
