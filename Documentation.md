@@ -9,7 +9,7 @@ Without these columns functions may not perform as expected.
 | factText  | The  question text presented to the user  | There is no factText if the fact question is presented by another kind of stimuli only (for example, an image) However, a fact question can be presented by a combination of text and other stimuli.  |
 | factId  | Unique numerical identifier of the fact | factId is always given, regardless of what kind of fact is presented (text, image, etc.)  |
 | reactionTime  | The amount of time between when the fact is presented on screen to when the first keystroke/click took place  | In general the reactionTime is shorter than the presentationDuration, because it takes time for the user to type out their whole response. In the case of multiple-choice questions they are the same, because the user only has to click once in total to submit their response.  |
-| sessionTime  | Total time of the session in ms | The total time is counted from the moment the session starts. |
+| presentationStartTime  | The timestamp at which the fact is first presented  | The timestamp is presented as [unix time](https://www.unixtimestamp.com/). |
 | correct  | Boolean whether user answered question correctly  | Facts that are presented in study trials (where the user does not have to give a response) are also counted as correct. |
 | sessionId  | A unique generated identifier of the session of this user and lesson | A new sessionId is generated when the user starts a lesson. If a user leave the lesson and re-starts it at another time, a new sessionId is generated. |
 
